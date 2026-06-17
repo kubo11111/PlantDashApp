@@ -1,0 +1,6 @@
+{
+  "name": "PlantDash",
+  "description": "A beautiful virtual plant simulator and tracker. Keep your virtual garden happy and watered!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
